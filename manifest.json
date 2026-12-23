@@ -14,7 +14,7 @@
                   },
                   {
                       "path":  "sources.md",
-                      "sha256":  "8ea7a8db011cbea1d5e3fb310a497d402e560bdec8eb65a08c78c432c238f152"
+                      "sha256":  "ccfc5b553a423a19607000661aab0184a7df1cb9cf28e6e7c9486eff8030c9d1"
                   },
                   {
                       "path":  "corrections.md",
@@ -22,7 +22,7 @@
                   },
                   {
                       "path":  "posts.md",
-                      "sha256":  "32136e569c99569586d9dbe83cdbedaeb5e4255d5b7a5c7f6862be81cb50458b"
+                      "sha256":  "31067296f67ce13bbcfcc8e3522d0d44005a50152a0f38bbe03fde2ab6a38a6e"
                   }
               ],
     "notes":  "哈希只针对本公开集文件；旧版不删，新版另记。"
