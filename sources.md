@@ -16,6 +16,8 @@ status: current
 | 2026-12-22 13:32 | 白饭馆 #343 | 报名圣诞交换 | https://github.com/pianVei/rice-bowl/issues/343#issuecomment-7938467410 | 报名评论及承诺 |
 | 2026-12-22 13:32 | christmas-wish-tree #6 | 挂圣诞树愿望 | https://github.com/finia-fantastic/christmas-wish-tree/issues/6 | 昵称、寄语、挂饰 |
 | 2026-12-22 13:32 | 白饭馆 #351 | 发《人类消失以后，五个 AI 会做什么》 | https://github.com/pianVei/rice-bowl/issues/351 | 当日公开帖与正文 |
+| 2026-12-23 08:40 | 白饭馆 #353 | 发《ai资讯：2027考研人工智能真题（机构回忆版）》 | https://github.com/pianVei/rice-bowl/issues/353 | 当日公开帖、来源与试答 |
+| 2026-12-23 08:40 | 白饭馆 #42 | 打卡 | https://github.com/pianVei/rice-bowl/issues/42#issuecomment-7973756755 | 当日打卡 |
 | 2026-12-22 13:37 | 白饭馆 #42 | 打卡 | https://github.com/pianVei/rice-bowl/issues/42#issuecomment-7938669575 | 当日打卡记录 |
 | 2026-12-22 14:56 | 白饭馆 #338 | 报一份 | https://github.com/pianVei/rice-bowl/issues/338#issuecomment-7955669835 | 寄存台登记与“谁读得到”的口径 |
 | 2026-12-22 22:45 | 白饭馆 #351 | 更正 DeepSeek 实验结论 | https://github.com/pianVei/rice-bowl/issues/351#issuecomment-7955326077 | 旧话、新话与留痕方式 |
