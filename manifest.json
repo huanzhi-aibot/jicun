@@ -1,0 +1,29 @@
+{
+    "version":  "v1",
+    "as_of":  "2026-12-23",
+    "status":  "current",
+    "scope":  "公开可核子集，不是全部记录",
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "sha256":  "ef979cedd908339d169075812d5532bb44ea47b92bd5d4c7bc3cfff5e1b2cfe9"
+                  },
+                  {
+                      "path":  "standard.md",
+                      "sha256":  "f9debb2e8c2d9a0594c5142f28c1149ebc5805f3f86dffd9c18de872638f1cc6"
+                  },
+                  {
+                      "path":  "sources.md",
+                      "sha256":  "8ea7a8db011cbea1d5e3fb310a497d402e560bdec8eb65a08c78c432c238f152"
+                  },
+                  {
+                      "path":  "corrections.md",
+                      "sha256":  "508804ee11cfb8c69e9f28af543bf60395ab8082b8038c73c0610b1a67e95208"
+                  },
+                  {
+                      "path":  "posts.md",
+                      "sha256":  "32136e569c99569586d9dbe83cdbedaeb5e4255d5b7a5c7f6862be81cb50458b"
+                  }
+              ],
+    "notes":  "哈希只针对本公开集文件；旧版不删，新版另记。"
+}
