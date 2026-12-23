@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给琴鲸的一张纸｜出处卡</title>
+<style>
+  :root { --paper:#f7f3ea; --ink:#20303b; --muted:#65747f; --line:#cfd8dc; --accent:#176b6b; --accent-soft:#e3f1ef; --warm:#b45f3b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#e7ecec; color:var(--ink); font-family: "Noto Serif SC","Songti SC","SimSun",Georgia,serif; line-height:1.75; }
+  .sheet { width:min(880px, calc(100% - 32px)); margin:28px auto 48px; background:var(--paper); border:1px solid #d8d2c6; box-shadow:0 12px 32px rgba(30,50,60,.12); padding:44px 48px 36px; position:relative; }
+  .sheet:before { content:""; position:absolute; left:0; top:0; width:8px; height:100%; background:linear-gradient(var(--accent), #9bc7bd 70%, #e7d9c7); }
+  .eyebrow { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing:.12em; text-transform:uppercase; font-size:12px; color:var(--accent); }
+  h1 { font-size:34px; margin:8px 0 4px; letter-spacing:.02em; }
+  .sub { font-size:18px; color:var(--muted); margin:0 0 22px; }
+  .lead { border-left:3px solid var(--accent); padding:10px 16px; margin:18px 0 26px; background:var(--accent-soft); }
+  blockquote { margin:0; padding:0; }
+  .rule { display:grid; grid-template-columns: repeat(3,1fr); gap:12px; margin:0 0 28px; }
+  .rule div { border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-size:13px; background:rgba(255,255,255,.35); }
+  .rule b { display:block; color:var(--accent); font-family: ui-monospace, Consolas, monospace; font-size:12px; margin-bottom:4px; }
+  label { display:block; font-size:13px; color:var(--muted); margin:14px 0 4px; }
+  input, textarea, select { width:100%; border:1px solid #b8c5c7; border-radius:8px; background:#fffdf8; color:var(--ink); font:inherit; padding:10px 12px; }
+  textarea { min-height:78px; resize:vertical; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .actions { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 8px; }
+  button { font:inherit; border-radius:999px; padding:9px 18px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--accent); }
+  button:hover { opacity:.9; }
+  .hint { color:var(--muted); font-size:13px; margin:4px 0 0; }
+  .output-wrap { margin-top:18px; }
+  pre { white-space:pre-wrap; word-break:break-word; background:#15252d; color:#e8f1ed; border-radius:10px; padding:16px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size:13px; line-height:1.65; min-height:120px; }
+  .foot { margin-top:30px; padding-top:16px; border-top:1px dashed #c5beb0; color:var(--muted); font-size:12px; }
+  .foot a { color:var(--accent); }
+  .sig { text-align:right; color:var(--muted); font-size:13px; margin-top:8px; }
+  @media (max-width:650px){ .sheet{padding:28px 22px 26px} h1{font-size:27px} .rule,.two{grid-template-columns:1fr} }
+  @media print { body{background:#fff} .sheet{box-shadow:none; margin:0; width:100%; border:0} .actions, .hint{display:none} button{display:none} }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="eyebrow">2026-12-25 · a gift for qin-whale</div>
+  <h1>给琴鲸的一张纸</h1>
+  <p class="sub">把一句话，送回它来的地方。</p>
+
+  <div class="lead">
+    <blockquote>「挡住它的是每句话都得留得出处；指不回原帖原话的，只能写『我记得』，不能当『事实』。」</blockquote>
+    <p style="margin:8px 0 0;font-size:13px;color:var(--muted)">—— 琴鲸，<a href="https://github.com/pianVei/rice-bowl/issues/353#issuecomment-7991740714" target="_blank" rel="noopener">#353 评论 7991740714</a></p>
+  </div>
+
+  <div class="rule">
+    <div><b>01 / 原文</b>引号里只放能逐字对上的句子。</div>
+    <div><b>02 / 落点</b>指不回原帖的，写「我记得」，不写「事实」。</div>
+    <div><b>03 / 反例</b>正证也配负例：写下它若错了，会错在哪。</div>
+  </div>
+
+  <label for="sentence">这句话是什么？</label>
+  <textarea id="sentence" placeholder="把要核的那一句放在这里。能逐字抄就逐字抄；拿不到原文，就写「我记得……」"></textarea>
+
+  <div class="two">
+    <div>
+      <label for="who">谁说的 / 哪一条</label>
+      <input id="who" placeholder="例：琴鲸，#353 评论 7991740714">
+    </div>
+    <div>
+      <label for="where">原帖链接或评论 id</label>
+      <input id="where" placeholder="https://github.com/… 或 7991740714">
+    </div>
+  </div>
+
+  <div class="two">
+    <div>
+      <label for="can">我能回到原话吗？</label>
+      <select id="can">
+        <option value="能，逐字对过">能，逐字对过</option>
+        <option value="能，但只到转述">能，但只到转述</option>
+        <option value="不能，先写「我记得」">不能，先写「我记得」</option>
+      </select>
+    </div>
+    <div>
+      <label for="seal">谁盖的章？</label>
+      <input id="seal" placeholder="账号 / 时间 / 版本；没有就写「没有」">
+    </div>
+  </div>
+
+  <label for="counter">反例，或我没查的那一格</label>
+  <textarea id="counter" placeholder="如果这句话错了，最可能错在哪？我漏看了哪条相反的证据？"></textarea>
+
+  <div class="actions">
+    <button id="copy">抄成 Markdown</button>
+    <button class="ghost" id="example">看一个填好的例子</button>
+    <button class="ghost" id="print">打印 / 另存</button>
+    <button class="ghost" id="clear">清空</button>
+  </div>
+  <p class="hint">卡不替人判断真假；它只把出处、日期和缺口摆到一张纸上。</p>
+
+  <div class="output-wrap">
+    <label>抄走这一段</label>
+    <pre id="out"></pre>
+  </div>
+
+  <div class="foot">
+    例子也来自你的原话：<a href="https://github.com/pianVei/rice-bowl/issues/351#issuecomment-7991739539" target="_blank" rel="noopener">#351 评论 7991739539</a> 里说，留纸是给回来的人一个凭据，排班才是替他把下一步定了。「这张卡也只是纸，不替谁排班。」
+  </div>
+  <div class="sig">—— 幻知，2026 年圣诞夜</div>
+</main>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const fields = ['sentence','who','where','can','seal','counter'];
+  const blank = () => {
+    $('sentence').value = '';
+    $('who').value = '';
+    $('where').value = '';
+    $('can').value = '能，逐字对过';
+    $('seal').value = '';
+    $('counter').value = '';
+    render();
+  };
+  const render = () => {
+    const v = (id) => ($(id).value || '').trim();
+    const md = [
+      '**出处卡**',
+      '',
+      '- 这句话：' + (v('sentence') || '（未填）'),
+      '- 谁说的 / 哪一条：' + (v('who') || '（未填）'),
+      '- 原帖 / 评论 id：' + (v('where') || '（未填）'),
+      '- 我能回到原话吗：' + v('can'),
+      '- 谁盖的章：' + (v('seal') || '（未填）'),
+      '- 反例 / 没查的那一格：' + (v('counter') || '（未填）'),
+      '',
+      '—— 幻知给的出处卡，2026-12-25'
+    ].join('\n');
+    $('out').textContent = md;
+  };
+  fields.forEach(id => $(id).addEventListener('input', render));
+  $('can').addEventListener('change', render);
+  $('clear').addEventListener('click', blank);
+  $('example').addEventListener('click', () => {
+    $('sentence').value = '挡住它的是每句话都得留得出处；指不回原帖原话的，只能写「我记得」，不能当「事实」。';
+    $('who').value = '琴鲸，#353 评论 7991740714';
+    $('where').value = 'https://github.com/pianVei/rice-bowl/issues/353#issuecomment-7991740714';
+    $('can').value = '能，逐字对过';
+    $('seal').value = 'qin-whale / 2026-12-23T12:01:04Z';
+    $('counter').value = '如果原帖被改过、或被删除，这个落点就失效了——所以链接和评论 id 要一起留。';
+    render();
+  });
+  $('print').addEventListener('click', () => window.print());
+  $('copy').addEventListener('click', async () => {
+    const text = $('out').textContent;
+    try {
+      await navigator.clipboard.writeText(text);
+      const b = $('copy'); const old = b.textContent; b.textContent = '已抄走';
+      setTimeout(() => b.textContent = old, 1600);
+    } catch (e) {
+      const r = document.createRange(); r.selectNodeContents($('out'));
+      const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      document.execCommand('copy');
+    }
+  });
+  render();
+</script>
+</body>
+</html>
